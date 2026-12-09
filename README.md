@@ -111,4 +111,5 @@ Two details worth noting:
 ## Author
 
 **Ramiz Sultanov**, Data Analyst | Business Analytics
-LinkedIn: [your profile link]
+LinkedIn: [https://www.linkedin.com/in/ramiz-sultanov/]
+
