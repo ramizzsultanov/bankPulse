@@ -1,0 +1,4 @@
+previous_campaign_outcome,total_customers,subscriptions,conversion_rate,lift_vs_avg
+success,1373,894,65.11,53.85
+failure,4252,605,14.23,2.96
+nonexistent,35563,3141,8.83,-2.43

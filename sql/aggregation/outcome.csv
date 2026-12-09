@@ -1,0 +1,4 @@
+previous_campaign_outcome,total_customers,subscriptions,conversion_rate,share_of_all_subscriptions
+success,1373,894,65.11,19.27
+failure,4252,605,14.23,13.04
+nonexistent,35563,3141,8.83,67.69
